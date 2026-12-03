@@ -160,6 +160,18 @@ dự án độc lập : chọn NPV dương
 -PP : không tính tới giá trị thời gian của tiền , chỉ tiêu này kh quan tâm mốc sau hoàn vốn nên khả năg miss cơ hội ngon
 
 
+-Đơn giản, dễ tính (có thể nhẩm được) :chỉ PP
+-Tính đến giá trị thời gian của tiền : tất cả trừ PP
+-Tính đủ các dòng tiền của dự án :NPV , IRR , PI
+-So sánh được các dự án khác nhau về quy mô vốn đầu tư và thời gian đầu tư:IRR ,PI
+-Thể hiện giá trị tăng thêm cho chủ đầu tư : NPV
+-Thể hiện tỷ lệ sinh lời của dự án : IRR PI
+-Tiêu chuẩn lựa chọn dự án rõ ràng : NPV , PI
+-Kết quả không phụ thuộc LSCK: PP IRR
+-Có thể xếp hạng đầu tư khi quy mô vốn giới hạn :IRR PI
+-hông có hiện tượng vô nghiệm, đa nghiệm: tất cả trừ IRR 
+
+
 
 
 
